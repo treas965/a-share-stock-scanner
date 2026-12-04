@@ -1,9 +1,10 @@
 {
-  "run_time_bjt": "2026-12-03T17:26:32.814235+08:00",
+  "run_time_bjt": "2026-12-05T00:24:54.115856+08:00",
   "mode": "close",
   "provider": "BaoStock",
-  "status": "running",
-  "checked": 0,
+  "status": "success",
+  "checked": 4416,
   "errors": 0,
-  "matches": 0
+  "matches": 0,
+  "total_universe": 4604
 }
