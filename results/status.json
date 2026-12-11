@@ -1,10 +1,11 @@
 {
-  "run_time_bjt": "2026-12-10T06:45:19.625961+08:00",
+  "run_time_bjt": "2026-12-11T08:40:41.157612+08:00",
   "mode": "close",
   "provider": "BaoStock",
-  "status": "partial",
-  "checked": 4421,
-  "errors": 18,
+  "status": "failed",
+  "checked": 4574,
+  "errors": 4099,
   "matches": 0,
-  "total_universe": 4605
+  "total_universe": 4605,
+  "error": "超过10%股票数据获取失败，结果不完整"
 }
